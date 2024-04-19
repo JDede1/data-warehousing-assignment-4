@@ -1,0 +1,35 @@
+# OS cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office temporary/lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Archives & exports
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Editor/project files
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+~*
+
+# Data handling scratch
+*.bak
+*.old
+
+# System-specific
+Icon?
+ehthumbs.db
